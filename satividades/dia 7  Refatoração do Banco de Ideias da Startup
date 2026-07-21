@@ -1,0 +1,53 @@
+banco_de_projetos = []
+opcao = ''
+
+def exibir_menu():
+    print('1-cadastrar')
+    print('2-listar')
+    print('3-sair')
+
+def cadastrar_projeto():
+    nome_do_projeto = input('Digite o nome do prjeto: ')
+    area = input('Digite sua área de trabalho: ')
+    faturamento_est = input('Digite o faturamento: ')
+    
+    novo_projeto = {
+        'nome': nome_do_projeto,
+        'area': area,
+        'faturamento': faturamento_est 
+
+    }
+
+    banco_de_projetos.append(novo_projeto)
+    print(f'Ideia {nome_do_projeto} foi cadastrado com sucesso')
+
+def listar_projetos():
+    
+    # # if not banco_de_projetos:
+    # print("Nenhum projeto cadastrado.")
+    # else:
+    
+    #     for i in banco_de_projetos:
+    #         print(f"\nProjeto {i}:")
+    #         print(f"  Nome: {banco_de_projetos ['nome_do_projeto']}")
+    #         print(f"  Área: {banco_de_projetos ['area']}")
+    #         print(f"  Faturamento: R$ {banco_de_projetos ['faturamento']:.2f}")
+            
+    while opcao != '3':
+        print()
+        exibir_menu()
+        print()
+
+        opcao = input('Escolha uma opção (1-3): ')
+
+        if opcao == '1':
+            cadastrar_projeto()
+
+        elif opcao == '2':
+            listar_projetos()
+
+        elif opcao == '3':
+            print('procedimento encerrado!!')
+
+        else:
+            print("Opção inválida! Por favor, escolha 1, 2 ou 3.")

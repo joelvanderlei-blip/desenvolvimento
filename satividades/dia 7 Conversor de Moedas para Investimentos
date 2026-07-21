@@ -1,0 +1,12 @@
+def converter_real_para_dolar(real, cotacao):
+    return real / cotacao
+
+valor_real = float(input('Coloque o valor em reais: '))
+cotacao = float(input('Coloque o valor da cotação: '))
+
+resultado = converter_real_para_dolar(valor_real, cotacao)
+
+print(f'O valor da convesão sera de: US$ {resultado:.2f}')
+
+
+    
