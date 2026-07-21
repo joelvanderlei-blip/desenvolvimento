@@ -23,7 +23,7 @@ def cadastrar_projeto():
 
 def listar_projetos():
     
-    # # if not banco_de_projetos:
+    # if not banco_de_projetos:
     # print("Nenhum projeto cadastrado.")
     # else:
     
